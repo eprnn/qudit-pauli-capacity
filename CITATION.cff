@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To cite the preprint accompanying these reproducibility materials, use the preferred citation."
+title: "Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels"
+type: software
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+    orcid: "https://orcid.org/0009-0006-7538-4661"
+version: "1.0.0"
+preferred-citation:
+  type: generic
+  title: "Unconditional O(1/d) qudit depolarizing quantum capacity thresholds and bosonic limits of phase-covariant Pauli channels"
+  authors:
+    - family-names: Pirinen
+      given-names: Erno
+      orcid: "https://orcid.org/0009-0006-7538-4661"
+  version: "1.0.0"
