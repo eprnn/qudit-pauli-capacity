@@ -2,7 +2,7 @@
 
 The preprint bounds the gap between the quantum capacity threshold of a depolarizing channel and one half. For a system with $d$ levels, that gap scales as $1/d$. The proof uses symmetric encodings across many channel uses and a limit to a bosonic channel.
 
-[Read the paper](qudit-pauli-capacity.pdf) · [Download the first edition](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0)
+[Read the paper](qudit-pauli-capacity.pdf) · [Download the first edition](https://github.com/eprnn/qudit-pauli-capacity/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25125540) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.qudit-pauli-capacityv1) · [Research page](https://ernopirinen.com/research/qudit-pauli-capacity/)
 
 Erno Pirinen · [ORCID](https://orcid.org/0009-0006-7538-4661) · 11 December 2026 · v1.0.0 · Preprint, not peer reviewed
 
